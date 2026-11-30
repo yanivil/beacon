@@ -30,6 +30,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
 - `docs/checks/2026-11-play-release.md`: the owner added 2 more testers
   on 20 November 2026 (25 on the list), and that evening Play showed
   "12 testers have currently been opted in for 4 days continuously".
+- `docs/checks/2026-11-play-release.md` and
+  `docs/store/play-console-answers.md` section 7: the closed test's
+  14 days were done on 30 November 2026, and the owner applied for
+  production access at 14:45 that day; the answers are recorded.
 
 ### Changed
 
@@ -47,6 +51,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
   17 November).
 - `README.md` and `docs/store/release-checklist.md` section 1: the list
   has 25 addresses, and Play counted 4 days on 20 November.
+- `README.md`, `docs/store/release-checklist.md` (sections 1 and 2)
+  and the Play release spec's status line: the 14 days are done and
+  production access is applied for; Google's decision is next. The
+  answer sheet's "Not in this round" section is now section 8.
 
 ## [1.0.4] - 2026-11-15
 

@@ -79,6 +79,10 @@ Before the closed test, which Google reviews:
   "12 testers have currently been opted in for 4 days
   continuously". The owner added 2 more addresses that day (25 on
   the list). On track for 30 November at the earliest.
+- **Done, 30 November 2026: the 14 days.** At 14:36 the dashboard
+  showed all three requirements done, including "Run your closed
+  test with at least 12 testers, for at least 14 days", and "Apply
+  for production" was active.
 
 - In Play Console: Test and release → Testing → Closed testing. Play
   already has a track, "Closed testing - Alpha"; Beacon uses it
@@ -105,6 +109,13 @@ Before the closed test, which Google reviews:
 
 ## 2. Apply for production access
 
+- **Done, 30 November 2026, 14:45: applied.** Claude drafted the
+  answers and the owner typed them in and sent the form. The answers
+  are in [`play-console-answers.md`](play-console-answers.md),
+  section 7. Google's decision is next; it usually takes 7 days or
+  less and comes by email to the account owner. Keep the closed test
+  running until then: Google can ask for more testing if fewer than
+  12 testers stay opted in.
 - When the dashboard shows the requirement as met, choose "Apply for
   production" on the Play Console dashboard and answer its questions about
   the test and the app.
