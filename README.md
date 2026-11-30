@@ -917,9 +917,8 @@ epilepsy should check with a doctor before using it.
 - Work on a `feature/<desc>` or `fix/<desc>` branch, never on `main`.
 - Never commit signing keys, passwords, tokens or credential files;
   [`.gitignore`](.gitignore) blocks the usual ones.
-- GitHub access uses only the repo-scoped token in the macOS keychain
-  (`github.com`, path `yanivil/beacon.git`); see the Git rules in
-  [`CLAUDE.md`](CLAUDE.md).
+- GitHub access uses the owner's `gh` login on this Mac (since
+  30 November 2026); see the Git rules in [`CLAUDE.md`](CLAUDE.md).
 - Every change comes with a PR draft (Title, Context/Why, Summary of Changes,
   Test Steps, Doc Impact), an updated README, and an entry under
   `[Unreleased]` in [`CHANGELOG.md`](CHANGELOG.md).
