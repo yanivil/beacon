@@ -55,6 +55,12 @@ and the project uses [Semantic Versioning](https://semver.org/).
   and the Play release spec's status line: the 14 days are done and
   production access is applied for; Google's decision is next. The
   answer sheet's "Not in this round" section is now section 8.
+- `CLAUDE.md` (Git rules) and `README.md` (Contributing): GitHub access
+  now uses the owner's `gh` login on this Mac, the owner's choice on
+  30 November 2026, because the repo-scoped keychain token was no
+  longer in the keychain. `git push` borrows the login for one command
+  with `-c credential.helper='!gh auth git-credential'`; git's config
+  and the keychain stay unchanged.
 
 ## [1.0.4] - 2026-11-15
 

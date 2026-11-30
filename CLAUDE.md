@@ -76,23 +76,25 @@ hard-of-hearing seniors. Follow every rule below in every session.
   branches.
 - Every change comes with a full **PR draft**: Title, Context/Why, Summary
   of Changes, Test Steps, Doc Impact.
-- Authenticate to GitHub **only with the repo-scoped token in the macOS
-  keychain**: server `github.com`, path `yanivil/beacon.git`, account
-  `yanivil`. Don't use gh's own login or any other credential, and don't run
-  `gh auth login` or `gh auth setup-git`.
-  - **git** (fetch, pull, push) uses it by itself through the `osxkeychain`
-    helper, because this repo's config has `credential.usehttppath true` and
-    `origin` is `https://yanivil@github.com/yanivil/beacon.git`. Leave both
-    as they are.
-  - **gh** (PRs, merges) gets it for one command at a time, run from the
+- Authenticate to GitHub **with my `gh` login on this Mac** (account
+  `yanivil`; `gh auth status` shows it). I chose this on 30 November 2026,
+  after the repo-scoped keychain token used before was no longer in the
+  keychain. Don't run `gh auth login`, `gh auth logout`, `gh auth refresh`
+  or `gh auth setup-git`, and don't change git's config.
+  - **git push** borrows gh's login for one command at a time, run from the
     repo root:
 
     ```bash
-    GH_TOKEN="$(printf 'protocol=https\nhost=github.com\npath=yanivil/beacon.git\nusername=yanivil\n\n' | GIT_TERMINAL_PROMPT=0 git credential fill | sed -n 's/^password=//p')" gh pr create ...
+    GIT_TERMINAL_PROMPT=0 git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push ...
     ```
 
-  - **Never print, log, commit or save the token anywhere else**, and never
-    create, change or delete keychain entries.
+    Fetch and pull need no sign-in, because the repository is public.
+    Leave this repo's `credential.usehttppath true` and `origin`
+    (`https://yanivil@github.com/yanivil/beacon.git`) as they are.
+  - **gh** (PRs, merges) uses its login by itself: `gh pr create ...`,
+    `gh pr merge ...`.
+  - **Never print, log, commit or save a token**, and never create, change
+    or delete keychain entries.
   - If access fails, stop and ask me.
 
 ## Code comments
