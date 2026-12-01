@@ -116,6 +116,8 @@ Before the closed test, which Google reviews:
   less and comes by email to the account owner. Keep the closed test
   running until then: Google can ask for more testing if fewer than
   12 testers stay opted in.
+- **Done, 1 December 2026: Google granted production access.** The
+  dashboard showed it at 19:18, a day after applying.
 - When the dashboard shows the requirement as met, choose "Apply for
   production" on the Play Console dashboard and answer its questions about
   the test and the app.
@@ -124,6 +126,16 @@ Before the closed test, which Google reviews:
 
 ## 3. The production release
 
+- **Started, 1 December 2026, with the owner's yes: sent for review
+  at 19:21.** Countries: all 177 and "Rest of World", the owner's
+  choice. Release: 5 (1.0.4) from the app bundle library, with no
+  release notes. Rollout: full; the form offered no rollout
+  percentage for the first production release, so there was no
+  staged start. Managed publishing is off, so Beacon goes live by
+  itself once Google approves it. Then: the store link in
+  `README.md`, a check of the store page and an install from it, and
+  watching Android vitals. The answers are in
+  [`play-console-answers.md`](play-console-answers.md), section 8.
 - Countries: decide which ones (all, or a few to start).
 - Release: promote the tested release to production, or upload a newer one.
   Use a staged rollout (for example 20% first) and watch Play Console's
