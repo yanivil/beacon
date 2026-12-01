@@ -34,6 +34,11 @@ and the project uses [Semantic Versioning](https://semver.org/).
   `docs/store/play-console-answers.md` section 7: the closed test's
   14 days were done on 30 November 2026, and the owner applied for
   production access at 14:45 that day; the answers are recorded.
+- `docs/checks/2026-11-play-release.md` and
+  `docs/store/play-console-answers.md` section 8: Google granted
+  production access on 1 December 2026, and with the owner's yes
+  5 (1.0.4) went to Google's review at 19:21 as the production
+  release, in all countries, as a full rollout, with no release notes.
 
 ### Changed
 
@@ -61,6 +66,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
   longer in the keychain. `git push` borrows the login for one command
   with `-c credential.helper='!gh auth git-credential'`; git's config
   and the keychain stay unchanged.
+- `README.md`, `docs/store/release-checklist.md` (sections 2 and 3)
+  and the Play release spec's status line: production access is
+  granted and the production release is in Google's review. The
+  answer sheet's "Not in this round" section is now section 9.
 
 ## [1.0.4] - 2026-11-15
 

@@ -128,7 +128,9 @@ contrast, big touch targets and plain wording.
       testers, went to Google's review that afternoon and was approved ten
       minutes later. At least 12 testers stayed opted in from 16 to
       30 November, and that day the owner applied for production
-      access; Google's review usually takes 7 days or less:
+      access. Google granted it on 1 December, and that evening
+      1.0.4 went to Google's review as the production release, in
+      all countries:
       [`docs/store/release-checklist.md`](docs/store/release-checklist.md).
       The spec is approved (11 November 2026):
       [`docs/specs/2026-11-11-play-release-design.md`](docs/specs/2026-11-11-play-release-design.md).
@@ -645,8 +647,10 @@ Visual Message Alerts".
   evening the list grew to 20 addresses, to 23 on 16 November and to
   25 on 20 November. By 10:00 on 16 November at least 12 testers had
   opted in, and the 14 days in a row were done on 30 November. That
-  day, at 14:45, the owner applied for production access; Google's
-  review usually takes 7 days or less:
+  day, at 14:45, the owner applied for production access, and Google
+  granted it on 1 December. At 19:21 that day, with the owner's yes,
+  1.0.4 went to Google's review as the production release, in all
+  countries as a full rollout:
   [`docs/store/release-checklist.md`](docs/store/release-checklist.md).
 
 ## Version 1.0.3: turn alerts OFF until turned back ON

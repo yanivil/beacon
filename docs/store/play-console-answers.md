@@ -160,8 +160,21 @@ accounts") describes them.
 The 1.0.4 version line was the owner's own request, not a tester's, so the
 answer says what it gives testers rather than that they asked for it.
 
-## 8. Not in this round
+## 8. Production release
 
-Countries and regions for production, pre-registration, and the
-production release. They are in
-[`release-checklist.md`](release-checklist.md).
+Answered on 1 December 2026, with the owner's yes ("I want all countries
+from start. please publish to production.").
+
+| Field | Answer |
+|---|---|
+| Countries and regions | All of them: 177 countries and regions and "Rest of World", the owner's choice, as on the closed test |
+| App bundle | 5 (1.0.4), added from the app bundle library |
+| Release name | 5 (1.0.4), Play's suggestion |
+| Release notes | None. The field is optional, and no text had been agreed for a first public release. |
+| Rollout | Full rollout. The form had no rollout percentage for this first production release. |
+| Managed publishing | Off, so the release goes live by itself once Google approves it |
+| Sent for review | 19:21, with the owner's yes |
+
+## 9. Not in this round
+
+Pre-registration and open testing. Beacon uses neither.
