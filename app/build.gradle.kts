@@ -71,11 +71,18 @@ android {
     buildTypes {
         release {
             signingConfig = signingConfigs.getByName("release")
-            // Shrinking stays off for 1.0.0: Beacon reads Xiaomi's Autostart
-            // through a hidden Android method by reflection (Autostart.kt),
-            // which shrinking could break, and the app is small.
-            isMinifyEnabled = false
-            isShrinkResources = false
+            // Shrinking (R8) is on since 1.0.5: it gives Google Play a mapping
+            // file for readable crash reports and makes the download smaller.
+            // Code reached only by name needs a keep rule in
+            // proguard-rules.pro. The Autostart read (Autostart.kt) needs
+            // none: it reflects on Android's own AppOpsManager, which R8
+            // never renames, and a failed read is already shown as unknown.
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
         }
     }
 
