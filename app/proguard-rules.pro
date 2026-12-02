@@ -14,3 +14,18 @@
 # rule listed TogglePauseAction.<init>() in usage.txt, so a widget tap
 # would do nothing.
 -keep class dev.beacon.widget.TogglePauseAction { <init>(); }
+
+# WorkManager's database. Glance 1.2.0 brings in WorkManager 2.7.1 and
+# Room 2.2.5, and Room creates the database (WorkDatabase_Impl) by class
+# name with its no-argument constructor. Their rules keep the class but
+# not that constructor, so R8 removed it: the first 1.0.5 build crashed at
+# start-up with "Failed to create an instance of
+# androidx.work.impl.WorkDatabase" (emulator, 2 December 2026).
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+
+# WorkManager's input mergers. WorkManager stores the merger's class name
+# with each job (OverwritingInputMerger by default) and creates it by that
+# name before a job runs, for example when Glance redraws the widget. The
+# same build listed their no-argument constructors as removed in
+# usage.txt, so those jobs would fail.
+-keep class * extends androidx.work.InputMerger { <init>(); }
