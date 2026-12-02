@@ -745,7 +745,9 @@ live ([spec](docs/specs/2026-12-02-release-shrinking-design.md),
   real phone (the Redmi 15C 5G is no longer available; the owner will name
   another) and the copy from Play.
 - **Version:** 1.0.5 (versionCode 6). Not on Google Play yet: it goes to
-  internal testing once 1.0.4 is live, with the owner's yes.
+  internal testing once 1.0.4 is live, with the owner's yes. Its release
+  notes, approved by the owner on 2 December 2026: "Beacon is now a
+  smaller download. Nothing else changes."
 
 ## What Step 1 found
 

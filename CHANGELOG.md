@@ -58,7 +58,8 @@ and the project uses [Semantic Versioning](https://semver.org/).
   3.1 MB. The version is 1.0.5 (versionCode 6), not on Google Play yet.
   `README.md` has a "Version 1.0.5" section;
   `docs/store/release-checklist.md` section 4 adds the shrinking checks;
-  `docs/store/play-console-answers.md` has proposed 1.0.5 release notes.
+  `docs/store/play-console-answers.md` has the 1.0.5 release notes, which
+  the owner approved on 2 December 2026.
 - `README.md`, `docs/store/play-console-answers.md` (1.0.4's release
   notes, as typed) and `docs/store/release-checklist.md` section 1: 1.0.4
   is on internal testing and on the closed test.
