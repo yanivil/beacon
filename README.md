@@ -716,6 +716,33 @@ section 8, item 7):
   went to the closed test's review at 11:51, and Google approved it at
   12:05, so the closed test offers 1.0.4.
 
+## Version 1.0.5: a smaller download
+
+Google Play warned on every bundle that it had no deobfuscation file,
+because shrinking (R8) was off. The owner asked to fix it, after 1.0.4 is
+live ([spec](docs/specs/2026-12-02-release-shrinking-design.md),
+[plan](docs/plans/2026-12-02-release-shrinking.md)):
+
+- **Shrinking is on in the release build:** code and resource shrinking
+  with Android's optimised rules. The bundle now carries the mapping file
+  Play asked for. Nothing in what Beacon does, says or shows changes.
+- **Three keep rules** in [`app/proguard-rules.pro`](app/proguard-rules.pro),
+  each found by a release-build check: the widget's tap handler, which
+  Glance creates by name, and WorkManager's database and input mergers,
+  which Glance's WorkManager 2.7.1 and Room 2.2.5 create by name. Without
+  the second, the first shrunk build crashed at start-up.
+- **Smaller:** the release bundle went from 8.8 MB to 4.1 MB (with the
+  mapping file), and the release APK from 23.9 MB to 3.1 MB.
+- **Checked on the emulator** (beacon-api36, Android 16, 2 December 2026):
+  installed over 1.0.4 with its settings kept, then opening, the test
+  alert, the widget's two tap choices, an SMS flashing with the screen
+  off, the Visual alerts switch, the version line, and no decision log
+  ([record](docs/checks/2026-12-release-shrinking.md)). Not tested yet: a
+  real phone (the Redmi 15C 5G is no longer available; the owner will name
+  another) and the copy from Play.
+- **Version:** 1.0.5 (versionCode 6). Not on Google Play yet: it goes to
+  internal testing once 1.0.4 is live, with the owner's yes.
+
 ## What Step 1 found
 
 On the test phone, Beacon works if the person grants three things:

@@ -155,6 +155,12 @@ Before the closed test, which Google reviews:
 5. Test the release build (see
    [`docs/checks/2026-11-play-release.md`](../checks/2026-11-play-release.md)
    for the smoke test), upload it to a testing track first, then promote it.
+   Since 1.0.5 the release build is shrunk (R8): run the checks in
+   [`docs/checks/2026-12-release-shrinking.md`](../checks/2026-12-release-shrinking.md)
+   on the release build itself, including an install over the previous
+   version, and look in `app/build/outputs/mapping/release/usage.txt` for
+   any class created by name whose constructor was removed. A new keep
+   rule goes in `app/proguard-rules.pro` with its reason.
 6. If the app ever gains a network feature, ads or analytics, update
    [`PRIVACY.md`](../../PRIVACY.md), the Data safety form and
    [`docs/store/play-console-answers.md`](play-console-answers.md) before

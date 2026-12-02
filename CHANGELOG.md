@@ -8,6 +8,15 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- `app/proguard-rules.pro`: Beacon's keep rules for the shrunk release
+  build: the widget's tap handler, and WorkManager's database and input
+  mergers (Glance's WorkManager 2.7.1 and Room 2.2.5 create them by
+  name; without the database rule the first shrunk build crashed at
+  start-up).
+- `docs/specs/2026-12-02-release-shrinking-design.md` (approved by the
+  owner on 2 December 2026), its plan, and
+  `docs/checks/2026-12-release-shrinking.md`: the shrunk 1.0.5 release
+  build on the emulator, installed over 1.0.4 with its settings kept.
 - `docs/checks/2026-11-play-release.md`: with the owner's yes, 5 (1.0.4)
   went to internal testing at 11:48 on 15 November 2026, with the same two
   warnings and no change in supported devices.
@@ -42,6 +51,13 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
+- The release build is shrunk (R8, code and resources), so its bundle
+  carries the mapping file Google Play asked for: the release bundle
+  went from 8.8 MB to 4.1 MB and the release APK from 23.9 MB to
+  3.1 MB. The version is 1.0.5 (versionCode 6), not on Google Play yet.
+  `README.md` has a "Version 1.0.5" section;
+  `docs/store/release-checklist.md` section 4 adds the shrinking checks;
+  `docs/store/play-console-answers.md` has proposed 1.0.5 release notes.
 - `README.md`, `docs/store/play-console-answers.md` (1.0.4's release
   notes, as typed) and `docs/store/release-checklist.md` section 1: 1.0.4
   is on internal testing and on the closed test.

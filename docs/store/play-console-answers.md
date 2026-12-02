@@ -103,6 +103,7 @@ If it asks anyway, Claude stops and asks.
 | Release notes (en-US) | First test version. For 1.0.1: "Adds a Privacy section at the end of Alert settings, with a button that opens the privacy policy." For 1.0.2, as typed: The "Read the privacy policy" button now always opens your web browser, and TalkBack says where it leads. If no browser can open the page, Beacon now says so clearly. |
 | Rollout | Only after the owner says yes in chat |
 | Release notes for 1.0.3, as typed (14 November 2026) | You can now turn alerts OFF until you turn them back ON. Use the new Visual alerts switch at the top of Alert settings, or choose in Alert settings that one tap on the widget turns alerts OFF until you tap it again. |
+| Release notes for 1.0.5, proposed (2 December 2026; waiting for the owner's approval) | Beacon is now a smaller download. Nothing else changes. |
 | Release notes for 1.0.4, as typed (15 November 2026) | Alert settings now ends with Beacon's version, such as "Beacon version 1.0.4", so you can see which version you have. |
 
 ## 6. Closed testing
