@@ -3,6 +3,7 @@
 | | |
 |---|---|
 | Status | Approved by the owner in chat, 2 December 2026 ("Approve design") |
+| Plan | [`docs/plans/2026-12-02-release-shrinking.md`](../plans/2026-12-02-release-shrinking.md) |
 | Date | 2 December 2026 |
 | Builds on | The Play release ([`2026-11-11-play-release-design.md`](2026-11-11-play-release-design.md)); 1.0.4 (versionCode 5) is in Google's production review |
 
