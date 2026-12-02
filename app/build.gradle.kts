@@ -50,8 +50,8 @@ android {
         //noinspection OldTargetApi
         targetSdk = 36
         // Every upload to Google Play needs a higher versionCode.
-        versionCode = 5
-        versionName = "1.0.4"
+        versionCode = 6
+        versionName = "1.0.5"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
