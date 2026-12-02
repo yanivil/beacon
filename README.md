@@ -726,18 +726,22 @@ live ([spec](docs/specs/2026-12-02-release-shrinking-design.md),
 - **Shrinking is on in the release build:** code and resource shrinking
   with Android's optimised rules. The bundle now carries the mapping file
   Play asked for. Nothing in what Beacon does, says or shows changes.
-- **Three keep rules** in [`app/proguard-rules.pro`](app/proguard-rules.pro),
-  each found by a release-build check: the widget's tap handler, which
-  Glance creates by name, and WorkManager's database and input mergers,
-  which Glance's WorkManager 2.7.1 and Room 2.2.5 create by name. Without
-  the second, the first shrunk build crashed at start-up.
+- **Four rules** in [`app/proguard-rules.pro`](app/proguard-rules.pro),
+  each found by a release-build check or the branch's final review: the
+  widget's tap handler, which Glance creates by name; the widget's class
+  name, which Glance saves on the phone; and WorkManager's database and
+  input mergers, which Glance's WorkManager 2.7.1 and Room 2.2.5 create
+  by name. Without the database rule, the first shrunk build crashed at
+  start-up.
 - **Smaller:** the release bundle went from 8.8 MB to 4.1 MB (with the
   mapping file), and the release APK from 23.9 MB to 3.1 MB.
 - **Checked on the emulator** (beacon-api36, Android 16, 2 December 2026):
   installed over 1.0.4 with its settings kept, then opening, the test
   alert, the widget's two tap choices, an SMS flashing with the screen
-  off, the Visual alerts switch, the version line, and no decision log
-  ([record](docs/checks/2026-12-release-shrinking.md)). Not tested yet: a
+  off, the Visual alerts switch, the version line, and no decision log;
+  and an update from 1.0.4 with its widget placed and setup done, after
+  which the widget still followed the switch and taps and an SMS still
+  flashed ([record](docs/checks/2026-12-release-shrinking.md)). Not tested yet: a
   real phone (the Redmi 15C 5G is no longer available; the owner will name
   another) and the copy from Play.
 - **Version:** 1.0.5 (versionCode 6). Not on Google Play yet: it goes to
@@ -873,9 +877,14 @@ missing ones. Debug builds and the unit tests don't need them. On a fresh
 clone without the key, this includes `./gradlew build` and
 `./gradlew assemble`, which build the release too: use the debug commands
 above instead (`:app:assembleDebug`, `:app:testDebugUnitTest`,
-`:app:lintDebug`). Code
-shrinking is off for release builds (see
-[`docs/specs/2026-11-11-play-release-design.md`](docs/specs/2026-11-11-play-release-design.md),
+`:app:lintDebug`). Since 1.0.5 release builds are shrunk (R8), so a
+release build needs its own checks on a device or the emulator, because
+the unit tests run on the unshrunk debug build. Beacon's keep rules, each
+with its reason, are in [`app/proguard-rules.pro`](app/proguard-rules.pro),
+and the checks are in
+[`docs/checks/2026-12-release-shrinking.md`](docs/checks/2026-12-release-shrinking.md).
+Up to 1.0.4 shrinking was off
+([`docs/specs/2026-11-11-play-release-design.md`](docs/specs/2026-11-11-play-release-design.md),
 section 4).
 
 Build the Step 1 test app:

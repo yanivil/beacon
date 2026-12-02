@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | Approved by the owner in chat, 2 December 2026 ("Approve design"). Built and checked on the emulator the same day, with two more keep rules than this design named (WorkManager's database and input mergers; [record](../checks/2026-12-release-shrinking.md)). Next: plan Task 5, the phone and Google Play, once 1.0.4 is live. |
+| Status | Approved by the owner in chat, 2 December 2026 ("Approve design"). Built and checked on the emulator the same day, with three more rules than this design named (WorkManager's database and input mergers, and the widget's class name; [record](../checks/2026-12-release-shrinking.md)). Next: plan Task 5, the phone and Google Play, once 1.0.4 is live. |
 | Plan | [`docs/plans/2026-12-02-release-shrinking.md`](../plans/2026-12-02-release-shrinking.md) |
 | Date | 2 December 2026 |
 | Builds on | The Play release ([`2026-11-11-play-release-design.md`](2026-11-11-play-release-design.md)); 1.0.4 (versionCode 5) is in Google's production review |

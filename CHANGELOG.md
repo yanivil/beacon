@@ -9,7 +9,8 @@ and the project uses [Semantic Versioning](https://semver.org/).
 ### Added
 
 - `app/proguard-rules.pro`: Beacon's keep rules for the shrunk release
-  build: the widget's tap handler, and WorkManager's database and input
+  build: the widget's tap handler, the widget's class name (Glance
+  saves it on the phone), and WorkManager's database and input
   mergers (Glance's WorkManager 2.7.1 and Room 2.2.5 create them by
   name; without the database rule the first shrunk build crashed at
   start-up).

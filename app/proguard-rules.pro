@@ -15,6 +15,17 @@
 # would do nothing.
 -keep class dev.beacon.widget.TogglePauseAction { <init>(); }
 
+# The widget's class name. Glance saves it on the phone, next to the
+# widget's receiver, and BeaconWidget().updateAll() finds the placed
+# widgets by that saved name. Without this rule R8 merged BeaconWidget
+# into a class named "o2", so after an update from 1.0.4 (which saved
+# "dev.beacon.widget.BeaconWidget") the widget would only redraw once
+# Android sent it an update and Glance saved the new name. Where that
+# broadcast doesn't arrive (HyperOS can hold back an app without
+# Autostart), the widget would keep showing ON while alerts are paused.
+# R8 may pick a new name in every release, so the name stays fixed.
+-keepnames class dev.beacon.widget.BeaconWidget
+
 # WorkManager's database. Glance 1.2.0 brings in WorkManager 2.7.1 and
 # Room 2.2.5, and Room creates the database (WorkDatabase_Impl) by class
 # name with its no-argument constructor. Their rules keep the class but
