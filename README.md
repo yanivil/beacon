@@ -131,7 +131,8 @@ contrast, big touch targets and plain wording.
       30 November, and that day the owner applied for production
       access. Google granted it on 1 December, and that evening
       1.0.4 went to Google's review as the production release, in
-      all countries; Google published it on 8 December:
+      all countries; Google published it on 8 December. 1.0.5
+      replaced it for all users on 9 December:
       [`docs/store/release-checklist.md`](docs/store/release-checklist.md).
       The spec is approved (11 November 2026):
       [`docs/specs/2026-11-11-play-release-design.md`](docs/specs/2026-11-11-play-release-design.md).
@@ -592,8 +593,10 @@ from the phone's own records. Nothing in the code changed.
 ## Google Play
 
 **Beacon is live on Google Play since 8 December 2026:**
-https://play.google.com/store/apps/details?id=dev.beacon. The production release is 1.0.4 (versionCode 5), in
-all 177 countries and regions plus "Rest of World"
+https://play.google.com/store/apps/details?id=dev.beacon. The production release is 1.0.5 (versionCode 6),
+live for all users since 9 December 2026; the first was 1.0.4
+(versionCode 5), from 8 December. Both are in all 177 countries and
+regions plus "Rest of World"
 ([record](docs/checks/2026-11-play-release.md)).
 
 Before that, Beacon went through Google Play's internal testing track, for a few testers:
@@ -747,17 +750,23 @@ live ([spec](docs/specs/2026-12-02-release-shrinking-design.md),
   off, the Visual alerts switch, the version line, and no decision log;
   and an update from 1.0.4 with its widget placed and setup done, after
   which the widget still followed the switch and taps and an SMS still
-  flashed ([record](docs/checks/2026-12-release-shrinking.md)). Not tested yet: a
-  real phone (the Redmi 15C 5G is no longer available; the owner will name
-  another) and the copy from Play.
+  flashed ([record](docs/checks/2026-12-release-shrinking.md)). Not tested: a
+  real phone (the Redmi 15C 5G is no longer available) and the copy from
+  Play.
 - **Version:** 1.0.5 (versionCode 6). On Google Play's internal testing
   since 9 December 2026 at 11:59, where Play no longer warned about a
-  deobfuscation file, and in Google's review for production since
-  12:06, for all users at once, with the owner's yes. Play had flagged
-  1.0.4's obfuscation at 0% (fix by February 2027); 1.0.5 fixes it.
+  deobfuscation file. Sent to Google's review for production at 12:06,
+  for all users at once, with the owner's yes, and **live at 100% the
+  same day**. Play had flagged 1.0.4's obfuscation at 0% (fix by
+  February 2027); it shows that issue for 1.0.4 only, not for 1.0.5.
   Not checked on a real phone, the owner's choice. Its release
   notes, approved by the owner on 2 December 2026: "Beacon is now a
   smaller download. Nothing else changes."
+- **Play's two suggestions for 1.0.5,** about edge-to-edge display,
+  have no deadline. Both point at the AndroidX Activity library's own
+  code behind `enableEdgeToEdge()`, which Beacon's two screens call;
+  Beacon's code doesn't use the deprecated calls Play names. No action
+  ([record](docs/checks/2026-11-play-release.md)).
 
 ## What Step 1 found
 
