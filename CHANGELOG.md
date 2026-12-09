@@ -8,6 +8,11 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- `docs/checks/2026-11-play-release.md`: Beacon went live on Google
+  Play on 8 December 2026 (seen on 9 December): 1.0.4 in production
+  in 178 countries and regions, 24 installs, the public store page
+  checked. Play then flagged 1.0.4's obfuscation at 0% (fix by
+  February 2027), which 1.0.5 fixes.
 - `app/proguard-rules.pro`: Beacon's keep rules for the shrunk release
   build: the widget's tap handler, the widget's class name (Glance
   saves it on the phone), and WorkManager's database and input
@@ -52,6 +57,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
+- `README.md` (the store link, the Google Play section and the
+  progress list), `docs/store/release-checklist.md` section 3, and
+  the status lines of the Play release and release shrinking specs:
+  Beacon is live on Google Play.
 - The release build is shrunk (R8, code and resources), so its bundle
   carries the mapping file Google Play asked for: the release bundle
   went from 8.8 MB to 4.1 MB and the release APK from 23.9 MB to
