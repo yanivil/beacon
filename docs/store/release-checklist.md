@@ -142,6 +142,12 @@ Before the closed test, which Google reviews:
   is below our threshold" (obfuscation 0%, fix by February 2027);
   1.0.5, with shrinking on, is the fix. Still to do: an install from
   the store page on a phone, and watching Android vitals.
+- **Done, 9 December 2026, with the owner's yes: 1.0.5 (versionCode 6)**
+  on internal testing at 11:59, where Play no longer warned about a
+  deobfuscation file, and **sent to production review at 12:06**,
+  100% in all countries (the owner chose that over a 20% start).
+  Not checked on a real phone first, the owner's choice. Watch
+  Android vitals and users' feedback once it is live.
 - Countries: decide which ones (all, or a few to start).
 - Release: promote the tested release to production, or upload a newer one.
   Use a staged rollout (for example 20% first) and watch Play Console's

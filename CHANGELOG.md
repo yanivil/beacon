@@ -6,8 +6,23 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- `CHANGELOG.md`: everything since 1.0.4 now sits under
+  `[1.0.5] - 2026-12-09`, the day 1.0.5 went to Google Play.
+
+## [1.0.5] - 2026-12-09
+
+Version 1.0.5 (versionCode 6) on Google Play's internal testing, and
+sent to Google's review for production, 100% in all countries.
+
 ### Added
 
+- `docs/checks/2026-11-play-release.md`: with the owner's yes, 6 (1.0.5)
+  went to internal testing at 11:59 on 9 December 2026, with one
+  warning instead of two (no deobfuscation warning), and to production
+  review at 12:06, 100% in all countries. The internal track now uses
+  both tester lists, the owner's choice.
 - `docs/checks/2026-11-play-release.md`: Beacon went live on Google
   Play on 8 December 2026 (seen on 9 December): 1.0.4 in production
   in 178 countries and regions, 24 installs, the public store page

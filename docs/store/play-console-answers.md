@@ -94,17 +94,17 @@ If it asks anyway, Claude stops and asks.
 
 | Field | Answer |
 |---|---|
-| Testers | An email list named "Beacon testers". The owner gives the addresses in chat or types them in; they never go into the repository. Since 15 November 2026, at the owner's request, internal testing uses its own list, "Beacon internal testers", with two addresses the owner named, so the closed test's testers can't end up on the internal test by mistake (a user who joins the internal test can't be on the closed test). |
+| Testers | An email list named "Beacon testers". The owner gives the addresses in chat or types them in; they never go into the repository. Since 15 November 2026, at the owner's request, internal testing uses its own list, "Beacon internal testers", with two addresses the owner named, so the closed test's testers can't end up on the internal test by mistake (a user who joins the internal test can't be on the closed test). Since 9 December 2026 the internal track uses both lists, the owner's choice, as that rule no longer matters after production access. |
 | Feedback URL or email | The contact email from section 3 |
 | App signing | Play App Signing with a Google-generated key (the default) |
 | Automatic protection | **On** (asked on the first release form; the owner chose to keep it on, 12 November 2026). Google adds an installer check to the copy Play delivers; [`PRIVACY.md`](../../PRIVACY.md) says so. |
 | App bundle | `app/build/outputs/bundle/release/app-release.aab`, built from `main` after the merge (Task 6) |
-| Release name | 1.0.0 (1); then 2 (1.0.1), 3 (1.0.2), 4 (1.0.3) and 5 (1.0.4), Play's suggestions |
+| Release name | 1.0.0 (1); then 2 (1.0.1), 3 (1.0.2), 4 (1.0.3), 5 (1.0.4) and 6 (1.0.5), Play's suggestions |
 | Release notes (en-US) | First test version. For 1.0.1: "Adds a Privacy section at the end of Alert settings, with a button that opens the privacy policy." For 1.0.2, as typed: The "Read the privacy policy" button now always opens your web browser, and TalkBack says where it leads. If no browser can open the page, Beacon now says so clearly. |
 | Rollout | Only after the owner says yes in chat |
 | Release notes for 1.0.3, as typed (14 November 2026) | You can now turn alerts OFF until you turn them back ON. Use the new Visual alerts switch at the top of Alert settings, or choose in Alert settings that one tap on the widget turns alerts OFF until you tap it again. |
 | Release notes for 1.0.4, as typed (15 November 2026) | Alert settings now ends with Beacon's version, such as "Beacon version 1.0.4", so you can see which version you have. |
-| Release notes for 1.0.5, approved by the owner (2 December 2026) | Beacon is now a smaller download. Nothing else changes. |
+| Release notes for 1.0.5, approved by the owner (2 December 2026) and typed on 9 December | Beacon is now a smaller download. Nothing else changes. |
 
 ## 6. Closed testing
 
@@ -175,6 +175,16 @@ from start. please publish to production.").
 | Rollout | Full rollout. The form had no rollout percentage for this first production release. |
 | Managed publishing | Off, so the release goes live by itself once Google approves it |
 | Sent for review | 19:21, with the owner's yes |
+
+1.0.5, answered on 9 December 2026 with the owner's yes ("Everyone now"):
+
+| Field | Answer |
+|---|---|
+| App bundle | 6 (1.0.5), added from the app bundle library (uploaded for internal testing the same day) |
+| Release name | 6 (1.0.5), Play's suggestion |
+| Release notes | Beacon is now a smaller download. Nothing else changes. (Approved by the owner on 2 December.) |
+| Rollout | 100%, "Available in all targeted countries". Updates allow a staged start; the owner chose all users at once. |
+| Sent for review | 12:06, with the owner's yes |
 
 ## 9. Not in this round
 

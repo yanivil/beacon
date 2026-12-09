@@ -750,10 +750,12 @@ live ([spec](docs/specs/2026-12-02-release-shrinking-design.md),
   flashed ([record](docs/checks/2026-12-release-shrinking.md)). Not tested yet: a
   real phone (the Redmi 15C 5G is no longer available; the owner will name
   another) and the copy from Play.
-- **Version:** 1.0.5 (versionCode 6). Not on Google Play yet: 1.0.4 is
-  live since 8 December, so it can go to internal testing, with the
-  owner's yes. Play now flags 1.0.4's obfuscation at 0% (fix by
-  February 2027), which 1.0.5 fixes. Its release
+- **Version:** 1.0.5 (versionCode 6). On Google Play's internal testing
+  since 9 December 2026 at 11:59, where Play no longer warned about a
+  deobfuscation file, and in Google's review for production since
+  12:06, for all users at once, with the owner's yes. Play had flagged
+  1.0.4's obfuscation at 0% (fix by February 2027); 1.0.5 fixes it.
+  Not checked on a real phone, the owner's choice. Its release
   notes, approved by the owner on 2 December 2026: "Beacon is now a
   smaller download. Nothing else changes."
 
