@@ -117,7 +117,8 @@ contrast, big touch targets and plain wording.
         widget's own alarm never fired. A message during a second pause,
         with the phone locked, didn't flash. Checks:
         [`docs/checks/2026-11-pause-on-battery.md`](docs/checks/2026-11-pause-on-battery.md).
-- [ ] **Google Play (in progress):** internal testing is done. Beacon
+- [x] **Google Play:** Beacon is live since 8 December 2026:
+      https://play.google.com/store/apps/details?id=dev.beacon. Internal testing is done. Beacon
       1.0.1 was installed from Play on the test phone and flashed for a
       message with the phone locked (12 November 2026). Google approved
       the store listing and Play forms the same day. Since 14 November,
@@ -130,7 +131,7 @@ contrast, big touch targets and plain wording.
       30 November, and that day the owner applied for production
       access. Google granted it on 1 December, and that evening
       1.0.4 went to Google's review as the production release, in
-      all countries:
+      all countries; Google published it on 8 December:
       [`docs/store/release-checklist.md`](docs/store/release-checklist.md).
       The spec is approved (11 November 2026):
       [`docs/specs/2026-11-11-play-release-design.md`](docs/specs/2026-11-11-play-release-design.md).
@@ -590,7 +591,12 @@ from the phone's own records. Nothing in the code changed.
 
 ## Google Play
 
-Beacon is on Google Play's internal testing track, for a few testers:
+**Beacon is live on Google Play since 8 December 2026:**
+https://play.google.com/store/apps/details?id=dev.beacon. The production release is 1.0.4 (versionCode 5), in
+all 177 countries and regions plus "Rest of World"
+([record](docs/checks/2026-11-play-release.md)).
+
+Before that, Beacon went through Google Play's internal testing track, for a few testers:
 1.0.0 (versionCode 1) since 12 November 2026 at 09:49, 1.0.1
 (versionCode 2, the in-app privacy link) since 10:22 the same day,
 1.0.2 (versionCode 3, the privacy link's fixes) since 14 November at 09:23,
@@ -744,8 +750,10 @@ live ([spec](docs/specs/2026-12-02-release-shrinking-design.md),
   flashed ([record](docs/checks/2026-12-release-shrinking.md)). Not tested yet: a
   real phone (the Redmi 15C 5G is no longer available; the owner will name
   another) and the copy from Play.
-- **Version:** 1.0.5 (versionCode 6). Not on Google Play yet: it goes to
-  internal testing once 1.0.4 is live, with the owner's yes. Its release
+- **Version:** 1.0.5 (versionCode 6). Not on Google Play yet: 1.0.4 is
+  live since 8 December, so it can go to internal testing, with the
+  owner's yes. Play now flags 1.0.4's obfuscation at 0% (fix by
+  February 2027), which 1.0.5 fixes. Its release
   notes, approved by the owner on 2 December 2026: "Beacon is now a
   smaller download. Nothing else changes."
 

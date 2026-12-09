@@ -136,6 +136,12 @@ Before the closed test, which Google reviews:
   `README.md`, a check of the store page and an install from it, and
   watching Android vitals. The answers are in
   [`play-console-answers.md`](play-console-answers.md), section 8.
+- **Done, 8 December 2026: Beacon is live** in 178 countries and
+  regions: https://play.google.com/store/apps/details?id=dev.beacon. Seen on 9 December, with 24 installs. The store
+  link is in `README.md`. Play then flagged "DEX code optimization
+  is below our threshold" (obfuscation 0%, fix by February 2027);
+  1.0.5, with shrinking on, is the fix. Still to do: an install from
+  the store page on a phone, and watching Android vitals.
 - Countries: decide which ones (all, or a few to start).
 - Release: promote the tested release to production, or upload a newer one.
   Use a staged rollout (for example 20% first) and watch Play Console's
