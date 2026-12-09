@@ -96,6 +96,11 @@ broadcast.
 
 - **A real phone,** including the camera light and, on a Xiaomi, the
   Autostart row. The Redmi 15C 5G used so far is no longer available
-  (owner, 2 December 2026); the owner will name the phone. Plan Task 5.
-- **The copy Play delivers,** and whether Play still shows the
-  deobfuscation warning for 1.0.5. That waits until 1.0.4 is live.
+  (owner, 2 December 2026). On 9 December the owner chose to release
+  1.0.5 without this check, on the emulator checks and users'
+  feedback. Plan Task 5.
+- **The copy Play delivers,** on a phone. Play itself no longer warns
+  about a deobfuscation file for 1.0.5 (internal testing, 9 December
+  2026), and its obfuscation issue shows only for 1.0.4. 1.0.5 is live
+  for all users since 9 December
+  ([record](2026-11-play-release.md)).

@@ -148,6 +148,12 @@ Before the closed test, which Google reviews:
   100% in all countries (the owner chose that over a 20% start).
   Not checked on a real phone first, the owner's choice. Watch
   Android vitals and users' feedback once it is live.
+- **Done, 9 December 2026: 1.0.5 is live** at 100%, replacing 1.0.4.
+  Play's obfuscation issue now shows only for 1.0.4. For 1.0.5 Play
+  lists two edge-to-edge suggestions with no deadline; both point at
+  the AndroidX Activity library's own code, so no action was taken.
+  Still to do: an install from the store page on a phone, and
+  watching Android vitals and users' feedback.
 - Countries: decide which ones (all, or a few to start).
 - Release: promote the tested release to production, or upload a newer one.
   Use a staged rollout (for example 20% first) and watch Play Console's

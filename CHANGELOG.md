@@ -6,6 +6,14 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- `docs/checks/2026-11-play-release.md`: 1.0.5 went live on Google
+  Play on 9 December 2026, 100% in all countries, replacing 1.0.4.
+  Play's obfuscation issue shows only for 1.0.4 now. Its two
+  edge-to-edge suggestions for 1.0.5 were traced with the mapping
+  file to the AndroidX Activity library's own code; no action.
+
 ### Changed
 
 - `CHANGELOG.md`: everything since 1.0.4 now sits under
